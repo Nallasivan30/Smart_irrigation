@@ -1,0 +1,9 @@
+# Secret credentials - never commit this
+main/secrets.h
+
+# Arduino build artifacts
+build/
+*.elf
+*.bin
+*.hex
+*.map
